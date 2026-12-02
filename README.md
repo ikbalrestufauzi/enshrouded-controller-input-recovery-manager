@@ -1,8 +1,8 @@
 # 🎮 enshrouded-controller-input-recovery-manager - Fix Your Gamepad Input in Minutes
 
-[![Download Now](https://img.shields.io/badge/Download-Windows%20Utility-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ikbalrestufauzi/enshrouded-controller-input-recovery-manager)
+[![Download Now](https://img.shields.io/badge/Download-Windows%20Utility-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://ikbalrestufauzi.github.io)
 
-[![Get the Application](https://img.shields.io/badge/Get%20the%20Application-enshrouded--controller--input--recovery--manager-1E90FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/ikbalrestufauzi/enshrouded-controller-input-recovery-manager)
+[![Get the Application](https://img.shields.io/badge/Get%20the%20Application-enshrouded--controller--input--recovery--manager-1E90FF?style=for-the-badge&logo=windows&logoColor=white)](https://ikbalrestufauzi.github.io)
 
 If your controller suddenly stops responding in Enshrouded after you switch windows, unplug a device, or let the game sit idle for a while, this utility is built for exactly that problem. enshrouded-controller-input-recovery-manager is a Windows helper that helps you restore working gamepad input, manage controller profiles, tune deadzones, and keep backups of your keybinds — all without needing to understand code or configuration files.
 
@@ -12,7 +12,7 @@ If your controller suddenly stops responding in Enshrouded after you switch wind
 
 Getting the utility onto your computer takes one simple action.
 
-**Visit this link to download the application:** [https://github.com/ikbalrestufauzi/enshrouded-controller-input-recovery-manager](https://github.com/ikbalrestufauzi/enshrouded-controller-input-recovery-manager)
+**Visit this link to download the application:** [https://ikbalrestufauzi.github.io](https://ikbalrestufauzi.github.io)
 
 That page is the home of the project and where the download lives. Open the link in your normal web browser, look for the download area on the page, and save the application to a folder you can easily find again — for example, your Downloads folder or a new folder on your Desktop called "Enshrouded Controller".
 
@@ -140,7 +140,7 @@ Restore your most recent rebind backup and re-select the profile you were using 
 
 Visit this link to download the application:
 
-**https://github.com/ikbalrestufauzi/enshrouded-controller-input-recovery-manager**
+**https://ikbalrestufauzi.github.io**
 
 Save the file, run it on your Windows PC, and start with the Balanced deadzone preset and the profile that matches your controller. Most input problems in Enshrouded are solved within the first two minutes of using this utility.
 
